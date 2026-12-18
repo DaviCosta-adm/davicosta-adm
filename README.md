@@ -4,7 +4,7 @@
 
 - I’m currently building software projects and exploring new technologies, especially AI and software development. **aurea career, neoguardai, zenko**
 
-- 🌱 I’m currently learning Python, Java, JavaScript, React, C++ and exploring Artificial Intelligence and Machine Learning. **CS50- Havard**
+- 🌱 I’m currently learning Python, Java, JavaScript, React, C++ and exploring Artificial Intelligence and Machine Learning. **CS50- Harvard**
 
 - 📫 How to reach me **💼 LinkedIn: Davi Costa 📧 Email: davibandeira.costa@gmail.com**
 
