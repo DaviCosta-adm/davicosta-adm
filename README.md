@@ -1,8 +1,5 @@
-<img width="512" height="512" alt="Agent Image - Seamless looping animated GIF_ 2D retro side-scrolling platformer_ flat vibrant illust" src="https://github.com/user-attachments/assets/f13e6197-ea44-4a87-b962-1ac1eebec558" />
+<img width="512" height="512" alt="Agent Image - Ultra-wide panoramic horizontal banner_ 31 wide landscape format_ seamless looping ani" src="https://github.com/user-attachments/assets/4e70204e-f473-4325-921a-77d8f6dd0cd0" />
 
-<p align="center">
-  <img src="assets/banner.gif" alt="Banner do projeto" width="100%">
-</p>
 <h1 align="center">Hey, I'm Davi Costa</h1>
 <h3 align="center">Aspiring Software Developer | AI & Machine Learning Enthusiast | Exploring Python, Java, JavaScript & React | Building ideas into reality.</h3>
 
