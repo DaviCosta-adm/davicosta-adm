@@ -1,4 +1,7 @@
-
+![Banner do projeto](assets/banner.gif)
+<p align="center">
+  <img src="assets/banner.gif" alt="Banner do projeto" width="100%">
+</p>
 <h1 align="center">Hey, I'm Davi Costa</h1>
 <h3 align="center">Aspiring Software Developer | AI & Machine Learning Enthusiast | Exploring Python, Java, JavaScript & React | Building ideas into reality.</h3>
 
