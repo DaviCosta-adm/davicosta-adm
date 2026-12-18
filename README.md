@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/36565573/README.1.md)
+
 <h1 align="center">Hey, I'm Davi Costa</h1>
 <h3 align="center">Aspiring Software Developer | AI & Machine Learning Enthusiast | Exploring Python, Java, JavaScript & React | Building ideas into reality.</h3>
 
