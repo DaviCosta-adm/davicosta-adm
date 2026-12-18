@@ -1,4 +1,4 @@
-<img width="512" height="512" alt="Agent Image - Ultra-wide panoramic horizontal banner_ 31 wide landscape format_ seamless looping ani" src="https://github.com/user-attachments/assets/4e70204e-f473-4325-921a-77d8f6dd0cd0" />
+<img width="1050" height="450" alt="Davi Costa banner_ 21x9 small" src="https://github.com/user-attachments/assets/68b58424-e572-42d1-b78e-9a59a8419d5e" />
 
 <h1 align="center">Hey, I'm Davi Costa</h1>
 <h3 align="center">Aspiring Software Developer | AI & Machine Learning Enthusiast | Exploring Python, Java, JavaScript & React | Building ideas into reality.</h3>
