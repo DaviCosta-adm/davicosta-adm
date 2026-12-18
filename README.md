@@ -1,5 +1,5 @@
 <img width="512" height="512" alt="Agent Image - Seamless looping animated GIF_ 2D retro side-scrolling platformer_ flat vibrant illust" src="https://github.com/user-attachments/assets/f13e6197-ea44-4a87-b962-1ac1eebec558" />
-![Banner do projeto](assets/banner.gif)
+
 <p align="center">
   <img src="assets/banner.gif" alt="Banner do projeto" width="100%">
 </p>
